@@ -1,30 +1,28 @@
-# Impex Eco Tech — Case Study
+# Impex Eco Tech case study
 
-Public showcase for a private client project. This repository contains documentation only — no source code, credentials, or client data. The client codebase is private.
+This is a public case study for a client project. The client code is private. This repo has no code. It only has this file.
 
-**Live site:** https://www.impexecotech.com
+Live site: https://www.impexecotech.com
 
-## Problem
+## What they needed
 
-Impex Eco Tech needed a credible corporate presence that presents its products and services across multiple sectors to both English- and Bangla-speaking audiences, plus internal tooling to manage the business behind the public catalog.
+Impex Eco Tech needed a company website. The site had to show their products and services in English and Bangla. They also needed a system to manage their work inside the company.
 
-## My role
+## What I did
 
-Full-stack developer — designed and built the public website and the accompanying management system, and handle deployment and ongoing development.
+I built the website. I am also building their management system. I handle deployment and updates.
 
-## Stack
+## Tools
 
-- Next.js and TypeScript
-- Tailwind CSS
-- Linux-based deployment with Docker and CI/CD
+Next.js, TypeScript, Tailwind CSS, Linux, Docker, CI/CD
 
-## Features
+## What is in it
 
-- Bilingual (English / বাংলা) corporate catalog across 8 sectors
-- Responsive, SEO-ready public pages
-- Custom management/ERP system in active development to support internal operations
-- Content structured so sectors and offerings can grow without redesign
+- Website in English and Bangla
+- Products from 8 sectors
+- Pages that work well on mobile
+- Management system, still in development
 
-## Notes
+## Note
 
-This is a summary of work delivered for a client. Implementation details, source code, and internal data remain in private repositories and are available to discuss on request.
+The real code is in a private repo. If you want to know more about this project, ask me.
