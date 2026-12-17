@@ -5,9 +5,9 @@ This is a public case study for a client project. The client code is private. Th
 Live site: https://www.impexecotech.com
 Management system demo: https://ecotechmanagement-gamma.vercel.app
 
-Demo login:
-User: admin
-Password: admin123
+Demo credentials are available on request.
+ 
+ 
 
 ## What they needed
 
